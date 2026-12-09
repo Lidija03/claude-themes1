@@ -1,0 +1,48 @@
+{
+  "name": "claude-themes",
+  "owner": {
+    "name": "Lidija03"
+  },
+  "plugins": [
+    {
+      "name": "pastel",
+      "source": "./plugins/pastel",
+      "description": "Soft pinks, lavender and mint. Sweet and gentle."
+    },
+    {
+      "name": "midnight",
+      "source": "./plugins/midnight",
+      "description": "Deep navy with glowing violet. Calm for late nights."
+    },
+    {
+      "name": "retro-terminal",
+      "source": "./plugins/retro-terminal",
+      "description": "Green glow on black, like an old computer."
+    },
+    {
+      "name": "sunset",
+      "source": "./plugins/sunset",
+      "description": "Warm coral, orange and gold. Golden hour all day."
+    },
+    {
+      "name": "forest",
+      "source": "./plugins/forest",
+      "description": "Mossy greens and bark browns. Cozy cabin energy."
+    },
+    {
+      "name": "candy-pop",
+      "source": "./plugins/candy-pop",
+      "description": "Bright, loud and fun. Bubblegum and lemon."
+    },
+    {
+      "name": "gothic",
+      "source": "./plugins/gothic",
+      "description": "Black, blood red and silver. Dramatic and moody."
+    },
+    {
+      "name": "ocean",
+      "source": "./plugins/ocean",
+      "description": "Teal and sea blue. Fresh like a beach morning."
+    }
+  ]
+}
